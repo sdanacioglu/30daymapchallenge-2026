@@ -14,9 +14,8 @@ window.TOPLANTI = {
 
   /* Sabit toplantılar */
   koordinasyon: { gun: 0, saat: "12:00", ilk: "2026-10-26", son: "2026-11-30" },
-  genel: { gun: 3, saat: "20:00", ilk: "2026-10-26", son: "2026-12-06",
-    istisna: { "2026-10-29": { tarih: "2026-10-28", not: "29 Ekim Cumhuriyet Bayramı nedeniyle Çarşamba" },
-               "2026-12-03": { not: "Kapanış toplantısı" } } },
+  genel: { gun: 3, saat: "20:00", ilk: "2026-10-26", son: "2026-11-30",
+    istisna: { "2026-10-29": { tarih: "2026-10-28", not: "29 Ekim Cumhuriyet Bayramı nedeniyle Çarşamba" } } },
   mentorToplanti: { ilk: "2026-10-26", son: "2026-11-29" },
 
   mentorler: [
