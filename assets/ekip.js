@@ -3,7 +3,7 @@
    Haritalar KOLEKSIYON'dan (data.js) gün numarasıyla otomatik eşleşir. */
 window.EKIP = {
   taslak: false,
-  guncelleme: "4 Kasım 2026",
+  guncelleme: "29 Kasım 2026",
   gunler: {
     1: [{"ad": "Burak Çevik"}],
     2: [{"ad": "Zuhal Evren"}],
@@ -31,6 +31,6 @@ window.EKIP = {
     26: [{"ad": "Meral Külkaya"}],
     27: [{"ad": "Serkan Türkkan"}],
     28: [{"ad": "Şevki Danacıoğlu"}],
-    29: [{"ad": "Gülçin Kekeç"}]
+    29: [{"ad": "Emre Koçan"}]
   }
 };
