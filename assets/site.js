@@ -31,8 +31,7 @@
     ["ekip.html", "ekip", "Ekip"],
     ["rehber.html", "rehber", "Rehber"],
     ["kaynaklar.html", "kaynaklar", "Kaynaklar"],
-    ["koleksiyon.html", "koleksiyon", "Koleksiyon"],
-    ["katil.html", "katil", "Katıl", "cta"]
+    ["koleksiyon.html", "koleksiyon", "Koleksiyon", "cta"]
   ];
   const header = document.getElementById("site-header");
   if (header) {
@@ -48,15 +47,7 @@
             `<a href="${href}"${cls ? ` class="${cls}"` : ""}${key === page ? ' aria-current="page"' : ""}>${label}</a>`).join("")}
         </nav>
       </div>`;
-    /* Final teslim şeridi: her sayfada menünün altında */
-    if (CONFIG.teslimForm) {
-      const serit = document.createElement("div");
-      serit.className = "teslim-serit";
-      serit.innerHTML = `<div class="wrap"><span>📤 <strong>Final teslim:</strong> harita gününden 3 gün önce, 23:59</span>
-        <span class="teslim-linkler"><a href="${esc(CONFIG.teslimForm)}" target="_blank" rel="noopener">Teslim formu →</a>
-        <a href="takvim.html">Etkinlik takvimi</a></span></div>`;
-      header.after(serit);
-    }
+    /* Final teslim şeridi: etkinlik tamamlandığı için kaldırıldı (30.11.2026) */
   }
   const footer = document.getElementById("site-footer");
   if (footer) {
